@@ -21,10 +21,10 @@
     root.lang = lang;
   }
 
-  // First visit: follow the OS dark-mode setting. Language defaults to English.
+  // First visit: follow the OS dark-mode setting. The site is English only (no language switch).
   var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
   setTheme(load('theme') || (prefersDark ? 'dark' : 'light'));
-  setLang(load('lang') || 'en');
+  setLang('en');
 
   document.addEventListener('DOMContentLoaded', function () {
     setTheme(root.getAttribute('data-theme'));
@@ -33,12 +33,6 @@
       var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       setTheme(next);
       save('theme', next);
-    });
-
-    document.getElementById('lang-toggle').addEventListener('click', function () {
-      var next = root.getAttribute('data-lang') === 'ja' ? 'en' : 'ja';
-      setLang(next);
-      save('lang', next);
     });
 
     // Email icon: build the mailto link here so the address isn't plain text in the HTML.

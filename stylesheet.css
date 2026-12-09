@@ -221,7 +221,7 @@ a img {
 /* ---- Layout (moved from index.html so all pages share it) ---- */
 
 .page {
-  max-width: 1100px;
+  max-width: 1000px;
   margin: 0 auto;
 }
 
@@ -383,24 +383,6 @@ img[src*="me.png"] {
 
 .nav-controls button:hover {
   border-color: var(--link-hover);
-}
-
-/* EN / JA button: the current language is highlighted, the other is faded */
-.lang-en,
-.lang-ja {
-  opacity: 0.45;
-}
-
-.lang-sep {
-  margin: 0 4px;
-  opacity: 0.35;
-}
-
-html:not([data-lang="ja"]) .lang-en,
-html[data-lang="ja"] .lang-ja {
-  opacity: 1;
-  font-weight: 700;
-  color: var(--link);
 }
 
 /* ---- EN / JA switching: elements with class "en" or "ja" are shown for that language only ---- */
@@ -879,6 +861,12 @@ ul.timeline:not(.plain) .tl-meta {
 
 .tl-title b {
   font-weight: 700;
+}
+
+/* Honors: award names in the same weight as other titles (e.g. Talks), no extra bold */
+ul.honors .tl-title,
+ul.honors .tl-title b {
+  font-weight: 500;
 }
 
 /* links in titles: same color as text; underline only on hover */
