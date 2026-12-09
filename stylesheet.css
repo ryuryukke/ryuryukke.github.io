@@ -8,6 +8,7 @@
   --border: #aaaaaa;
   --nav-bg: rgba(245, 244, 239, 0.92);
   --button-bg: #EBEAE3;
+  --divider: #E0DED4;
 }
 
 html[data-theme="dark"] {
@@ -19,6 +20,7 @@ html[data-theme="dark"] {
   --border: #555555;
   --nav-bg: rgba(22, 24, 29, 0.92);
   --button-bg: #2a2d34;
+  --divider: #2f323a;
   color-scheme: dark;
 }
 
@@ -59,11 +61,25 @@ hr {
   display: none;
 }
 
-/* section headings: serif display font (Newsreader) */
+/* section headings: small uppercase monospace label, followed by a thin line to the right */
 heading {
-  font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex: 1;
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
   font-weight: 500;
-  font-size: 28px;
+  font-size: 15px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+heading::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: var(--divider);
 }
 
 papertitle {
@@ -441,11 +457,9 @@ html:not([data-lang="ja"]) .ja {
 /* ---- Section heading row with an "All →" link on the right (News, Selected Works) ---- */
 .section-header {
   display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  margin-bottom: 8px;
-  padding-bottom: 6px;
-  border-bottom: 1px solid var(--border);
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 14px;
 }
 
 .see-all {
@@ -570,15 +584,26 @@ ul.news-list strong {
 
 /* Research page: section headings (Journal / Preprints / ...) */
 td h6 {
-  margin: 28px 0 10px;
-  padding-bottom: 4px;
-  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 32px 0 14px;
+}
+
+td h6::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: var(--divider);
 }
 
 td h6 strong {
-  font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
-  font-size: 22px;
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13px;
   font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
 }
 
 /* ---- Research page: publication entries (title / authors / labels + buttons) ---- */
@@ -936,9 +961,7 @@ ul.timeline .tags {
 
 /* section headings on the CV page get a light underline */
 table.cv-section heading {
-  display: block;
-  padding-bottom: 6px;
-  border-bottom: 1px solid var(--border);
+  margin-bottom: 6px;
 }
 
 /* ---- CV page: equal spacing between sections (tables with class="cv-section") ---- */
