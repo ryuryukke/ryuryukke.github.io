@@ -715,15 +715,16 @@ html[data-theme="dark"] {
   background-color: var(--achv-bg);
 }
 
+/* links inside highlight labels: no underline until hovered */
 .hl a {
   color: inherit;
-  text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-decoration: none;
   text-underline-offset: 2px;
 }
 
 .hl a:hover {
   color: var(--link-hover);
+  text-decoration: underline;
 }
 
 .pub-meta {
@@ -855,16 +856,16 @@ ul.timeline:not(.plain) .tl-meta {
   font-weight: 700;
 }
 
-/* links in titles: same color as text, with a light underline */
+/* links in titles: same color as text; underline only on hover */
 .tl-title a {
   color: inherit;
-  text-decoration: underline;
-  text-decoration-color: var(--border);
+  text-decoration: none;
   text-underline-offset: 3px;
 }
 
 .tl-title a:hover {
   color: var(--link-hover);
+  text-decoration: underline;
   text-decoration-color: var(--link-hover);
 }
 
@@ -882,12 +883,12 @@ ul.timeline:not(.plain) .tl-meta {
 }
 
 /* small school/company logo before a title */
-/* the logo sits in a fixed box to the left of the text, spanning the title and detail lines */
+/* the logo sits in a fixed square box to the left of the text; logo files are pre-sized so all look equally large */
 img.icon.tl-logo {
   position: absolute;
   left: 7.6em;
   top: 0;
-  width: 64px !important;
+  width: 48px !important;
   height: 48px;
   margin: 0;
   object-fit: contain;
@@ -904,7 +905,7 @@ html[data-theme="dark"] img.icon.tl-logo {
 /* push the title and details right to make room for the logo */
 .tl-title:has(.tl-logo),
 .tl-title:has(.tl-logo) ~ .tl-meta {
-  margin-left: 78px;
+  margin-left: 62px;
 }
 
 /* small rounded labels (reviewed venues, "Full Tuition Exemption", ...) */
@@ -1087,13 +1088,13 @@ html[data-theme="dark"] span[style*="color: red"] {
   img.icon.tl-logo {
     left: 0;
     top: 1.9em;
-    width: 48px !important;
-    height: 36px;
+    width: 40px !important;
+    height: 40px;
   }
 
   .tl-title:has(.tl-logo),
   .tl-title:has(.tl-logo) ~ .tl-meta {
-    margin-left: 60px;
+    margin-left: 52px;
   }
 
   ul.timeline:not(.plain) > li {
