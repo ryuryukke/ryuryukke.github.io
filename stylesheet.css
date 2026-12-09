@@ -1,13 +1,13 @@
 /* ---- Theme colors (light is default; dark is set by site.js via data-theme) ---- */
 :root {
-  --bg: #ffffff;
+  --bg: #F5F4EF;
   --text: #1a1a1a;
   --muted: #666666;
   --link: #1772d0;
   --link-hover: #f09228;
   --border: #aaaaaa;
-  --nav-bg: rgba(255, 255, 255, 0.92);
-  --button-bg: #f2f2f2;
+  --nav-bg: rgba(245, 244, 239, 0.92);
+  --button-bg: #EBEAE3;
 }
 
 html[data-theme="dark"] {
@@ -44,34 +44,36 @@ th,
 tr,
 p,
 a {
-  font-family: 'Google Sans', sans-serif;
+  font-family: 'Source Sans 3', sans-serif;
   font-size: 17px
 }
 
 strong {
-  font-family: 'Google Sans', sans-serif;
+  font-family: 'Source Sans 3', sans-serif;
   font-size: 17px;
   font-weight: 700;
-  /* or the highest weight supported by Google Sans */
+  /* or the highest weight supported by Source Sans 3 */
 }
 
 hr {
   display: none;
 }
 
+/* section headings: serif display font (Newsreader) */
 heading {
-  font-family: 'Google Sans', sans-serif;
-  font-size: 26px;
+  font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+  font-weight: 500;
+  font-size: 28px;
 }
 
 papertitle {
-  font-family: 'Google Sans', sans-serif;
+  font-family: 'Source Sans 3', sans-serif;
   font-size: 18px;
   font-weight: 700
 }
 
 name {
-  font-family: 'Google Sans', sans-serif;
+  font-family: 'Source Sans 3', sans-serif;
   font-size: 36px;
 }
 
@@ -352,7 +354,7 @@ img[src*="me.png"] {
 }
 
 .nav-controls button {
-  font-family: 'Google Sans', sans-serif;
+  font-family: 'Source Sans 3', sans-serif;
   font-size: 15px;
   min-width: 36px;
   padding: 4px 10px;
@@ -401,7 +403,7 @@ html:not([data-lang="ja"]) .ja {
 
 .tags a,
 .tags button {
-  font-family: 'Google Sans', sans-serif;
+  font-family: 'Source Sans 3', sans-serif;
   font-size: 15px;
   line-height: 1.4;
   padding: 2px 14px;
@@ -461,11 +463,11 @@ html:not([data-lang="ja"]) .ja {
 }
 
 /* ---- Home header: name / role / icon links ---- */
-/* name: formal serif (Libre Baskerville); Japanese name falls back to Noto Serif JP (Mincho) */
+/* name: serif display font (Newsreader); Japanese name falls back to Noto Serif JP (Mincho) */
 .profile-name {
   margin: 0 0 22px;
-  font-family: 'Libre Baskerville', 'Noto Serif JP', Georgia, serif;
-  font-weight: 400;
+  font-family: 'Newsreader', 'Noto Serif JP', Georgia, serif;
+  font-weight: 500;
   font-size: 42px;
   line-height: 1.15;
 }
@@ -574,8 +576,9 @@ td h6 {
 }
 
 td h6 strong {
-  font-size: 20px;
-  font-weight: 600;
+  font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+  font-size: 22px;
+  font-weight: 500;
 }
 
 /* ---- Research page: publication entries (title / authors / labels + buttons) ---- */
